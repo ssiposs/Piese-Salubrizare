@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Madi Auto Clean V4 Brand Mark">
+    <line x1="64" y1="25.5" x2="64" y2="9" stroke="#F26A1B" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="78.73" y1="28.43" x2="85.05" y2="13.19" stroke="#F26A1B" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="91.22" y1="36.78" x2="102.89" y2="25.11" stroke="#F26A1B" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="99.57" y1="49.27" x2="114.81" y2="42.95" stroke="#F26A1B" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="102.5" y1="64" x2="119" y2="64" stroke="#2FA366" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="99.57" y1="78.73" x2="114.81" y2="85.05" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="91.22" y1="91.22" x2="102.89" y2="102.89" stroke="#2FA366" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="78.73" y1="99.57" x2="85.05" y2="114.81" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="64" y1="102.5" x2="64" y2="119" stroke="#2FA366" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="49.27" y1="99.57" x2="42.95" y2="114.81" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="36.78" y1="91.22" x2="25.11" y2="102.89" stroke="#2FA366" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="28.43" y1="78.73" x2="13.19" y2="85.05" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="25.5" y1="64" x2="9" y2="64" stroke="#2FA366" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="28.43" y1="49.27" x2="13.19" y2="42.95" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="36.78" y1="36.78" x2="25.11" y2="25.11" stroke="#2FA366" stroke-width="6.6" stroke-linecap="round"/>
+    <line x1="49.27" y1="28.43" x2="42.95" y2="13.19" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round"/>
+    <circle cx="64" cy="64" r="31.5" fill="#FFFFFF"/>
+    <circle cx="64" cy="64" r="27.5" stroke="#2FA366" stroke-width="1.8" stroke-opacity="0.5"/>
+    <!-- Optically centered bold architectural M -->
+    <path d="M45.5 79.5 V48.5 H53.8 L64 65.5 L74.2 48.5 H82.5 V79.5 H75 V61.4 L66.5 75.2 H61.5 L53 61.4 V79.5 Z" fill="#12201C"/>
+    <!-- Subtle orange accent bar right under the M -->
+    <rect x="54" y="84.5" width="20" height="3.2" rx="1.6" fill="#F26A1B"/>
+</svg>

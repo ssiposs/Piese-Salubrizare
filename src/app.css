@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+
+@theme {
+	--font-display: 'Barlow', ui-sans-serif, system-ui, sans-serif;
+	--font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+	--font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+
+	--color-stone-bg: #f3f4f0;
+	--color-stone-muted: #eaece6;
+	--color-stone-line: #d8ddd7;
+	--color-forest-ink: #12201c;
+	--color-forest-deep: #0d1714;
+	--color-forest-surface: #1a2d27;
+	--color-safety-orange: #f26a1b;
+	--color-safety-orange-hover: #d9570d;
+	--color-brand-green: #1f7a4c;
+	--color-brand-green-soft: #e6f3ec;
+	--color-muted-ink: #4a5954;
+}
+
+@layer base {
+	html {
+		font-family: var(--font-sans);
+		color: var(--color-forest-ink);
+		background-color: var(--color-stone-bg);
+		scroll-padding-top: 5.5rem;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	.font-display {
+		font-family: var(--font-display);
+		font-feature-settings: 'cv01' on, 'ss01' on;
+	}
+
+	.font-mono {
+		font-family: var(--font-mono);
+		font-variant-numeric: tabular-nums;
+	}
+}
+
+.bg-tech-grid {
+	background-color: var(--color-stone-bg);
+	background-image:
+		radial-gradient(ellipse 70% 55% at 85% 10%, rgba(31, 122, 76, 0.07), transparent 70%),
+		radial-gradient(ellipse 55% 45% at 10% 90%, rgba(242, 106, 27, 0.05), transparent 65%);
+}
+
+.bg-tech-grid-dark {
+	background-color: var(--color-forest-ink);
+	background-image: radial-gradient(
+		ellipse 60% 80% at 90% 0%,
+		rgba(31, 122, 76, 0.16),
+		transparent 70%
+	);
+}
+
+@keyframes marquee-scroll {
+	0% {
+		transform: translateX(0);
+	}
+	100% {
+		transform: translateX(-50%);
+	}
+}
+
+.animate-marquee {
+	display: flex;
+	width: max-content;
+	animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee-slow {
+	display: flex;
+	width: max-content;
+	animation: marquee-scroll 48s linear infinite;
+}
+
+.animate-marquee-reverse {
+	display: flex;
+	width: max-content;
+	animation: marquee-scroll 52s linear infinite reverse;
+}
+
+.animate-marquee:hover,
+.animate-marquee-slow:hover,
+.animate-marquee-reverse:hover {
+	animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.animate-marquee,
+	.animate-marquee-slow,
+	.animate-marquee-reverse {
+		animation: none;
+		flex-wrap: wrap;
+		width: auto;
+	}
+}

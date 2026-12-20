@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none" role="img" aria-label="Madi Auto Clean — Transparent Favicon">
+  <style>
+    .blade-neutral { fill: #12201C; }
+    .blade-green { fill: #1F7A4C; }
+    .hub-ring { fill: #12201C; }
+    .hub-bg { fill: #FFFFFF; }
+    .m-letter { fill: #12201C; }
+    @media (prefers-color-scheme: dark) {
+      .blade-neutral { fill: #FFFFFF; }
+      .blade-green { fill: #10B981; }
+      .hub-ring { fill: #FFFFFF; }
+      .hub-bg { fill: #12201C; }
+      .m-letter { fill: #FFFFFF; }
+    }
+  </style>
+  <!-- 18 Curved Turbine Rotary-Brush Blades (Transparent Background) -->
+  <g>
+    <path d="M 70 38 Q 84.83 24.35 104.11 19.43 L 93.83 13.85 Q 77.51 22.59 74.45 38.31 Z" fill="#F26A1B"/>
+    <path d="M 80.94 39.93 Q 99.64 32.04 119.34 34.16 L 111.58 25.43 Q 93.26 27.97 85.02 41.76 Z" fill="#F26A1B"/>
+    <path d="M 90.57 45.49 Q 110.77 44.43 128.39 53.03 L 123.95 42.21 Q 105.91 38.4 93.79 48.62 Z" fill="#F26A1B"/>
+    <path d="M 97.71 54 Q 116.92 59.89 130.63 74.26 L 129.96 62.58 Q 114.32 52.54 99.65 58.02 Z" fill="#F26A1B"/>
+    <path d="M 101.51 64.44 Q 117.71 76.64 125.73 94.84 L 129.11 83.64 Q 117.78 69.04 101.98 68.88 Z" fill="#F26A1B"/>
+    <path d="M 101.51 75.56 Q 112.66 92.54 113.84 112.39 L 120.89 103.05 Q 115.42 85.4 100.43 79.92 Z" class="blade-neutral"/>
+    <path d="M 97.71 86 Q 102.07 105.76 96.52 124.85 L 106.4 118.43 Q 107.17 99.94 95.18 89.73 Z" class="blade-green"/>
+    <path d="M 90.57 94.51 Q 87.9 114.56 76.38 130.67 L 87.78 128.34 Q 94.96 111.27 87.01 97.45 Z" class="blade-neutral"/>
+    <path d="M 80.94 100.07 Q 71.56 117.97 55.2 129.18 L 66.81 130.92 Q 79.23 117.28 76.64 101.3 Z" class="blade-green"/>
+    <path d="M 70 102 Q 55.17 115.65 35.89 120.57 L 46.17 126.15 Q 62.49 117.41 65.55 101.69 Z" class="blade-neutral"/>
+    <path d="M 59.06 100.07 Q 40.36 107.96 20.66 105.84 L 28.42 114.57 Q 46.74 112.03 54.98 98.24 Z" class="blade-green"/>
+    <path d="M 49.43 94.51 Q 29.23 95.57 11.61 86.97 L 16.05 97.79 Q 34.09 101.6 46.21 91.38 Z" class="blade-neutral"/>
+    <path d="M 42.29 86 Q 23.08 80.11 9.37 65.74 L 10.04 77.42 Q 25.68 87.46 40.35 81.98 Z" class="blade-green"/>
+    <path d="M 38.49 75.56 Q 22.29 63.36 14.27 45.16 L 10.89 56.36 Q 22.22 70.96 38.02 71.12 Z" class="blade-neutral"/>
+    <path d="M 38.49 64.44 Q 27.34 47.46 26.16 27.61 L 19.11 36.95 Q 24.58 54.6 39.57 60.08 Z" class="blade-green"/>
+    <path d="M 42.29 54 Q 37.93 34.24 43.48 15.15 L 33.6 21.57 Q 32.83 40.06 44.82 50.27 Z" class="blade-neutral"/>
+    <path d="M 49.43 45.49 Q 52.1 25.44 63.62 9.33 L 52.22 11.66 Q 45.04 28.73 52.99 42.55 Z" class="blade-green"/>
+    <path d="M 59.06 39.93 Q 68.44 22.03 84.8 10.82 L 73.19 9.08 Q 60.77 22.72 63.36 38.7 Z" class="blade-neutral"/>
+  </g>
+  <!-- Center Hub Rings -->
+  <circle cx="70" cy="70" r="30" class="hub-ring"/>
+  <circle cx="70" cy="70" r="24" class="blade-green"/>
+  <circle cx="70" cy="70" r="19" class="hub-bg"/>
+  <!-- Precision Geometric M Centered at (70, 70) -->
+  <path d="M 57 80 V 60 H 63 L 70 70.5 L 77 60 H 83 V 80 H 77.5 V 69 L 70 79.5 L 62.5 69 V 80 Z" class="m-letter"/>
+</svg>

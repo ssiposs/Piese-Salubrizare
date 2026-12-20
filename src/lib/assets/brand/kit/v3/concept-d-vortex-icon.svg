@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="Madi Auto Clean — Icon D">
+    <path d="M50 23.5 Q54.51 13.28 64.06 6.73" stroke="#F26A1B" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M60.14 25.52 Q68.22 17.8 79.55 15.4" stroke="#F26A1B" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M68.74 31.26 Q79.16 27.22 90.54 29.34" stroke="#F26A1B" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M74.48 39.86 Q85.65 40.11 95.36 46.43" stroke="#F26A1B" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M76.5 50 Q86.72 54.51 93.27 64.06" stroke="#1F7A4C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M74.48 60.14 Q82.2 68.22 84.6 79.55" stroke="#12201C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M68.74 68.74 Q72.78 79.16 70.66 90.54" stroke="#1F7A4C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M60.14 74.48 Q59.89 85.65 53.57 95.36" stroke="#12201C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M50 76.5 Q45.49 86.72 35.94 93.27" stroke="#1F7A4C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M39.86 74.48 Q31.78 82.2 20.45 84.6" stroke="#12201C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M31.26 68.74 Q20.84 72.78 9.46 70.66" stroke="#1F7A4C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M25.52 60.14 Q14.35 59.89 4.64 53.57" stroke="#12201C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M23.5 50 Q13.28 45.49 6.73 35.94" stroke="#1F7A4C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M25.52 39.86 Q17.8 31.78 15.4 20.45" stroke="#12201C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M31.26 31.26 Q27.22 20.84 29.34 9.46" stroke="#1F7A4C" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M39.86 25.52 Q40.11 14.35 46.43 4.64" stroke="#12201C" stroke-width="5.2" stroke-linecap="round"/>
+    <circle cx="50" cy="50" r="21" fill="#12201C"/>
+    <circle cx="50" cy="50" r="11.5" fill="#FFFFFF"/>
+    <circle cx="50" cy="50" r="5.5" fill="#1F7A4C"/>
+    <circle cx="50" cy="34.5" r="2.1" fill="#F26A1B"/>
+    <circle cx="65.5" cy="50" r="2.1" fill="#FFFFFF"/>
+    <circle cx="50" cy="65.5" r="2.1" fill="#FFFFFF"/>
+    <circle cx="34.5" cy="50" r="2.1" fill="#FFFFFF"/>
+</svg>

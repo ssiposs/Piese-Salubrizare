@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Madi Auto Clean — Brand Mark Light">
+  <!-- Light Tile Variant (for Stamps, Invoices, Light Badges) -->
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#FFFFFF" stroke="#D8DDD7" stroke-width="3"/>
+
+  <!-- Radial Sweeper Brush Ring -->
+  <g stroke-width="5.5" stroke-linecap="round">
+    <line x1="64" y1="15" x2="64" y2="26" stroke="#F26A1B"/>
+    <line x1="82.7" y1="18.7" x2="78.5" y2="28.9" stroke="#F26A1B"/>
+    <line x1="98.6" y1="29.4" x2="90.9" y2="37.1" stroke="#F26A1B"/>
+    <line x1="109.3" y1="45.3" x2="99.1" y2="49.5" stroke="#F26A1B"/>
+
+    <line x1="113" y1="64" x2="102" y2="64" stroke="#1F7A4C"/>
+    <line x1="109.3" y1="82.7" x2="99.1" y2="78.5" stroke="#1F7A4C"/>
+    <line x1="98.6" y1="98.6" x2="90.9" y2="90.9" stroke="#1F7A4C"/>
+    <line x1="82.7" y1="109.3" x2="78.5" y2="99.1" stroke="#1F7A4C"/>
+    <line x1="64" y1="113" x2="64" y2="102" stroke="#1F7A4C"/>
+    <line x1="45.3" y1="109.3" x2="49.5" y2="99.1" stroke="#1F7A4C"/>
+    <line x1="29.4" y1="98.6" x2="37.1" y2="90.9" stroke="#1F7A4C"/>
+    <line x1="18.7" y1="82.7" x2="28.9" y2="78.5" stroke="#1F7A4C"/>
+    <line x1="15" y1="64" x2="26" y2="64" stroke="#1F7A4C"/>
+    <line x1="18.7" y1="45.3" x2="28.9" y2="49.5" stroke="#1F7A4C"/>
+    <line x1="29.4" y1="29.4" x2="37.1" y2="37.1" stroke="#1F7A4C"/>
+    <line x1="45.3" y1="18.7" x2="49.5" y2="28.9" stroke="#1F7A4C"/>
+  </g>
+
+  <circle cx="64" cy="64" r="32" fill="#F3F4F0" stroke="#1F7A4C" stroke-width="2.5" stroke-opacity="0.35"/>
+
+  <path d="M44 80 V47 H53.2 L64 65.5 L74.8 47 H84 V80 H75.6 V60.8 L66.6 76 H61.4 L52.4 60.8 V80 Z" fill="#12201C"/>
+</svg>

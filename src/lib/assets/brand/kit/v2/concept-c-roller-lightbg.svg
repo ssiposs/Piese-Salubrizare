@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 120" fill="none" role="img" aria-label="Madi Auto Clean — Concept C: Helical Roller and Zig-Zag Rings">
+  <!-- Emblem: Cylindrical Roller Brush & Wavy Zig-Zag Rings (modern German industrial mark) -->
+  <g transform="translate(12, 14)">
+    <!-- Machined Roller Shaft Ends -->
+    <rect x="0" y="38" width="14" height="16" rx="3" fill="#12201C"/>
+    <rect x="130" y="38" width="14" height="16" rx="3" fill="#12201C"/>
+
+    <!-- Core Tube Backing -->
+    <rect x="14" y="30" width="116" height="32" rx="6" fill="#12201C"/>
+
+    <!-- 5 Bold Helical Zig-Zag Brush Ring Ribbons wrapping the drum -->
+    <path d="M18 16 L32 10 L44 76 L30 82 Z" fill="#1F7A4C"/>
+    <path d="M40 16 L54 10 L66 76 L52 82 Z" fill="#2FA366"/>
+    <path d="M62 16 L76 10 L88 76 L74 82 Z" fill="#1F7A4C"/>
+    <path d="M84 16 L98 10 L110 76 L96 82 Z" fill="#2FA366"/>
+    <!-- Final Safety-Orange High-Visibility Ring -->
+    <path d="M106 16 L120 10 L130 76 L116 82 Z" fill="#F26A1B"/>
+
+    <!-- Subtle Bristle Tip Notches along Top & Bottom -->
+    <g stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.65">
+      <line x1="25" y1="15" x2="27" y2="25"/>
+      <line x1="47" y1="15" x2="49" y2="25"/>
+      <line x1="69" y1="15" x2="71" y2="25"/>
+      <line x1="91" y1="15" x2="93" y2="25"/>
+      <line x1="113" y1="15" x2="115" y2="25"/>
+      <line x1="35" y1="67" x2="37" y2="77"/>
+      <line x1="57" y1="67" x2="59" y2="77"/>
+      <line x1="79" y1="67" x2="81" y2="77"/>
+      <line x1="101" y1="67" x2="103" y2="77"/>
+      <line x1="122" y1="67" x2="124" y2="77"/>
+    </g>
+  </g>
+
+  <rect x="176" y="20" width="1.5" height="80" rx="0.75" fill="#D8DDD7"/>
+
+  <!-- Wordmark + Brush Specialist Slogan -->
+  <g transform="translate(200, 0)">
+    <text x="0" y="62" fill="#12201C" font-family="Barlow, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="1.2">MADI AUTO CLEAN</text>
+    <rect x="2" y="77" width="30" height="3.5" rx="1.75" fill="#F26A1B"/>
+    <text x="42" y="84" fill="#1F7A4C" font-family="Barlow, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2.8">EXPERT PERII AUTOMĂTURĂTOARE</text>
+  </g>
+</svg>

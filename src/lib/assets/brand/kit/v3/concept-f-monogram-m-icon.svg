@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" role="img" aria-label="Madi Auto Clean — Icon F">
+    <polygon points="48,21.07 46.5,4.13 53.5,4.13 52,21.07" fill="#F26A1B"/>
+    <polygon points="59.23,22.51 64.32,6.29 70.78,8.96 62.92,24.04" fill="#F26A1B"/>
+    <polygon points="69.04,28.13 79.96,15.09 84.91,20.04 71.87,30.96" fill="#F26A1B"/>
+    <polygon points="75.96,37.08 91.04,29.22 93.71,35.68 77.49,40.77" fill="#F26A1B"/>
+    <polygon points="78.93,48 95.87,46.5 95.87,53.5 78.93,52" fill="#1F7A4C"/>
+    <polygon points="77.49,59.23 93.71,64.32 91.04,70.78 75.96,62.92" fill="#12201C"/>
+    <polygon points="71.87,69.04 84.91,79.96 79.96,84.91 69.04,71.87" fill="#1F7A4C"/>
+    <polygon points="62.92,75.96 70.78,91.04 64.32,93.71 59.23,77.49" fill="#12201C"/>
+    <polygon points="52,78.93 53.5,95.87 46.5,95.87 48,78.93" fill="#1F7A4C"/>
+    <polygon points="40.77,77.49 35.68,93.71 29.22,91.04 37.08,75.96" fill="#12201C"/>
+    <polygon points="30.96,71.87 20.04,84.91 15.09,79.96 28.13,69.04" fill="#1F7A4C"/>
+    <polygon points="24.04,62.92 8.96,70.78 6.29,64.32 22.51,59.23" fill="#12201C"/>
+    <polygon points="21.07,52 4.13,53.5 4.13,46.5 21.07,48" fill="#1F7A4C"/>
+    <polygon points="22.51,40.77 6.29,35.68 8.96,29.22 24.04,37.08" fill="#12201C"/>
+    <polygon points="28.13,30.96 15.09,20.04 20.04,15.09 30.96,28.13" fill="#1F7A4C"/>
+    <polygon points="37.08,24.04 29.22,8.96 35.68,6.29 40.77,22.51" fill="#12201C"/>
+    <!-- Precision Solid Hub Housing the Ownable 'M' Monogram -->
+    <circle cx="50" cy="50" r="25.5" fill="#12201C"/>
+    <circle cx="50" cy="50" r="22.5" stroke="#1F7A4C" stroke-width="1.5" stroke-opacity="0.5"/>
+    <path d="M36.5 61 V39 H42.8 L50 51.2 L57.2 39 H63.5 V61 H57.8 V48.2 L51.8 58.2 H48.2 L42.2 48.2 V61 Z" fill="#FFFFFF"/>
+</svg>

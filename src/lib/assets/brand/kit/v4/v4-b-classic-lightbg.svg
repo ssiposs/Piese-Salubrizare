@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656 128" fill="none" role="img" aria-label="Madi Auto Clean V4-B Classic Green Heritage">
+  <g transform="translate(10, 14)">
+    <!-- Rotating Beacon (faithful outline/solid) -->
+    <path d="M77.5 11.5 C77.5 5.8 80.5 3 84.5 3 C88.5 3 91.5 5.8 91.5 11.5 Z" fill="#F26A1B"/>
+    <path d="M81 11.5 V7.2 C81 5.6 82.4 4.8 84.5 4.8 C86.6 4.8 88 5.6 88 7.2 V11.5 Z" fill="#FFFFFF" opacity="0.35"/>
+
+    <!-- Faithful Classic All-Green Hopper -->
+    <path d="M7 27.5 C7 24 9.6 21.5 13.2 20.8 L67.5 11.5 C71 10.9 74 13.5 74 17 V63 H55.5 C53 54 45.5 48.2 36.5 48.2 C27.5 48.2 20 54 17.5 63 H11 C8.8 63 7 61.2 7 59 Z" fill="#247F49"/>
+    <!-- Original White Curved Hopper Seam & Horizontal Line -->
+    <path d="M7 30 Q12 40 24 40 H74" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+    <path d="M22 47.5 H53" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+
+    <!-- Faithful Classic All-Green Vertical Column & Curved Cab -->
+    <path d="M77 12.5 H103.5 C115.5 12.5 124.5 21 127.5 34.5 L130.5 49 V63 H121 C118.5 54 111 48.2 102 48.2 C93 48.2 85.5 54 83 63 H77 Z" fill="#247F49"/>
+    <!-- Large Panoramic Window Cutout (faithful to original!) -->
+    <path d="M88 18 H101.5 C110 18 116.8 24.5 119.5 34.5 L121.5 43.5 H88 Z" fill="#FFFFFF"/>
+    <!-- Cab Door Line Cutout -->
+    <path d="M88 47.5 H122" stroke="#FFFFFF" stroke-width="2.4"/>
+    <!-- Steering Wheel inside Cab -->
+    <path d="M111.5 42.5 L116 33" stroke="#247F49" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M111.5 32.5 L119 35.5" stroke="#247F49" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Chassis Undercarriage Connector -->
+    <rect x="53" y="56" width="32" height="7" fill="#247F49"/>
+
+    <!-- Rear Wheel (Original Concentric Green Ring Style) -->
+    <circle cx="36.5" cy="67.5" r="14.2" fill="#247F49"/>
+    <circle cx="36.5" cy="67.5" r="8.2" fill="#FFFFFF"/>
+    <circle cx="36.5" cy="67.5" r="4.2" fill="#247F49"/>
+
+    <!-- Front Wheel -->
+    <circle cx="102" cy="67.5" r="14.2" fill="#247F49"/>
+    <circle cx="102" cy="67.5" r="8.2" fill="#FFFFFF"/>
+    <circle cx="102" cy="67.5" r="4.2" fill="#247F49"/>
+
+    <!-- Classic Front Rotary Brush Assembly -->
+    <rect x="127" y="57.5" width="18" height="4.2" rx="1.5" fill="#247F49"/>
+    <rect x="137" y="54" width="8" height="10" rx="1.5" fill="#247F49"/>
+    <rect x="132.5" y="61.5" width="19" height="4.5" rx="2" fill="#247F49"/>
+    <!-- Trapezoidal Brush Head with Orange Leading Edge -->
+    <path d="M132 67.5 H155 L161.5 82 H125.5 Z" fill="#247F49"/>
+    <path d="M148 67.5 H155 L161.5 82 H152.5 Z" fill="#F26A1B"/>
+    <path d="M136 69.5 L133.5 80.5 M143 69.5 V80.5 M150 69.5 L153 80.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="4" y="90" width="162" height="4" rx="2" fill="#247F49"/>
+    <rect x="128" y="90" width="38" height="4" rx="2" fill="#F26A1B"/>
+  </g>
+
+  <rect x="198" y="24" width="1.5" height="80" rx="0.75" fill="#D8DDD7"/>
+
+  <g transform="translate(222, 0)">
+    <text x="0" y="66" fill="#12201C" font-family="Barlow, 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="1.2">MADI AUTO CLEAN</text>
+    <rect x="2" y="81" width="32" height="3.5" rx="1.75" fill="#F26A1B"/>
+    <text x="44" y="88" fill="#1F7A4C" font-family="Barlow, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" letter-spacing="3.2">PERII PENTRU SALUBRIZARE</text>
+  </g>
+</svg>

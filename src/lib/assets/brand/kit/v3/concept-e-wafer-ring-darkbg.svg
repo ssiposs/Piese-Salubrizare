@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 120" fill="none" role="img" aria-label="Madi Auto Clean — VARIANTA E · WAFER RING (VALÓDI KEFEGYŰRŰ 2 HAJTÓPINNEL / PINTENI) Dark">
+  <g transform="translate(14, 10)">
+    <polygon points="48.6,22.54 47.4,4.07 52.6,4.07 51.4,22.54" fill="#F26A1B"/>
+    <polygon points="55.76,23.11 59.38,4.97 64.4,6.31 58.46,23.83" fill="#F26A1B"/>
+    <polygon points="62.52,25.52 70.71,8.93 75.21,11.53 64.94,26.91" fill="#F26A1B"/>
+    <polygon points="68.43,29.59 80.64,15.69 84.31,19.36 70.41,31.57" fill="#F26A1B"/>
+    <polygon points="73.09,35.06 88.47,24.79 91.07,29.29 74.48,37.48" fill="#F26A1B"/>
+    <polygon points="76.17,41.54 93.69,35.6 95.03,40.62 76.89,44.24" fill="#F26A1B"/>
+    <polygon points="77.46,48.6 95.93,47.4 95.93,52.6 77.46,51.4" fill="#FFFFFF"/>
+    <polygon points="76.89,55.76 95.03,59.38 93.69,64.4 76.17,58.46" fill="#2FA366"/>
+    <polygon points="74.48,62.52 91.07,70.71 88.47,75.21 73.09,64.94" fill="#2FA366"/>
+    <polygon points="70.41,68.43 84.31,80.64 80.64,84.31 68.43,70.41" fill="#FFFFFF"/>
+    <polygon points="64.94,73.09 75.21,88.47 70.71,91.07 62.52,74.48" fill="#2FA366"/>
+    <polygon points="58.46,76.17 64.4,93.69 59.38,95.03 55.76,76.89" fill="#2FA366"/>
+    <polygon points="51.4,77.46 52.6,95.93 47.4,95.93 48.6,77.46" fill="#FFFFFF"/>
+    <polygon points="44.24,76.89 40.62,95.03 35.6,93.69 41.54,76.17" fill="#2FA366"/>
+    <polygon points="37.48,74.48 29.29,91.07 24.79,88.47 35.06,73.09" fill="#2FA366"/>
+    <polygon points="31.57,70.41 19.36,84.31 15.69,80.64 29.59,68.43" fill="#FFFFFF"/>
+    <polygon points="26.91,64.94 11.53,75.21 8.93,70.71 25.52,62.52" fill="#2FA366"/>
+    <polygon points="23.83,58.46 6.31,64.4 4.97,59.38 23.11,55.76" fill="#2FA366"/>
+    <polygon points="22.54,51.4 4.07,52.6 4.07,47.4 22.54,48.6" fill="#FFFFFF"/>
+    <polygon points="23.11,44.24 4.97,40.62 6.31,35.6 23.83,41.54" fill="#2FA366"/>
+    <polygon points="25.52,37.48 8.93,29.29 11.53,24.79 26.91,35.06" fill="#2FA366"/>
+    <polygon points="29.59,31.57 15.69,19.36 19.36,15.69 31.57,29.59" fill="#FFFFFF"/>
+    <polygon points="35.06,26.91 24.79,11.53 29.29,8.93 37.48,25.52" fill="#2FA366"/>
+    <polygon points="41.54,23.83 35.6,6.31 40.62,4.97 44.24,23.11" fill="#2FA366"/>
+    <!-- Authentic Brush Ring Core with 2 Drive Pins (Pinteni) -->
+    <circle cx="50" cy="50" r="24" fill="#FFFFFF"/>
+    <circle cx="50" cy="50" r="15.5" fill="#12201C"/>
+    <!-- Top & Bottom Drive Pins (Pinteni) jutting inward like real wafer rings -->
+    <rect x="46.5" y="32" width="7" height="6.5" rx="1.5" fill="#F26A1B"/>
+    <rect x="46.5" y="61.5" width="7" height="6.5" rx="1.5" fill="#2FA366"/>
+    <circle cx="50" cy="50" r="5" fill="#2FA366" opacity="0.22"/>
+  </g>
+  <rect x="134" y="20" width="1.5" height="80" rx="0.75" fill="#FFFFFF" opacity="0.22"/>
+  <g transform="translate(158, 0)">
+    <text x="0" y="61" fill="#FFFFFF" font-family="Barlow, 'Helvetica Neue', Arial, sans-serif" font-size="39" font-weight="800" letter-spacing="1.2">MADI AUTO CLEAN</text>
+    <rect x="2" y="76" width="32" height="3.5" rx="1.75" fill="#F26A1B"/>
+    <text x="44" y="83" fill="#5ED194" font-family="Barlow, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3.0">PERII &amp; INELE DE SALUBRIZARE</text>
+  </g>
+</svg>
