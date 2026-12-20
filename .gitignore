@@ -1,7 +1,10 @@
 node_modules
 .svelte-kit
+.cloudflare
+.wrangler
 build
 .env
 .env.*
+.dev.vars*
 !.env.example
 .DS_Store

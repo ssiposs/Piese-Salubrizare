@@ -9,7 +9,20 @@
 	}
 
 	let { children }: Props = $props();
+
+	const cfAnalyticsToken =
+		(import.meta.env.VITE_CF_WEB_ANALYTICS_TOKEN as string | undefined)?.trim() ?? '';
 </script>
+
+<svelte:head>
+	{#if import.meta.env.PROD && cfAnalyticsToken}
+		<script
+			defer
+			src="https://static.cloudflareinsights.com/beacon.min.js"
+			data-cf-beacon={JSON.stringify({ token: cfAnalyticsToken })}
+		></script>
+	{/if}
+</svelte:head>
 
 <div class="flex min-h-screen flex-col bg-stone-bg text-forest-ink">
 	<Header />
