@@ -1,0 +1,125 @@
+name: Demo Preview (Manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'Művelet: deploy (bekapcsol) vagy delete (lekapcsol)'
+        type: choice
+        required: true
+        default: deploy
+        options:
+          - deploy
+          - delete
+      version:
+        description: 'Git tag vagy branch neve (pl. v0, v1, v2)'
+        type: string
+        required: true
+        default: v0
+      preview_name:
+        description: 'Opcionális név az URL-hez (üresen = version, pl. v0 -> v0-piese-salubrizare...)'
+        type: string
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  demo-preview:
+    name: ${{ inputs.action == 'deploy' && 'Deploy' || 'Delete' }} demo (${{ inputs.preview_name || inputs.version }})
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      INPUT_ACTION: ${{ inputs.action }}
+      INPUT_VERSION: ${{ inputs.version }}
+      INPUT_PREVIEW_NAME: ${{ inputs.preview_name }}
+
+    steps:
+      - name: Validate inputs and Cloudflare secrets
+        id: meta
+        shell: bash
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::error::Hiányzik a CLOUDFLARE_API_TOKEN vagy CLOUDFLARE_ACCOUNT_ID GitHub Secret (Settings -> Secrets and variables -> Actions)."
+            exit 1
+          fi
+
+          RAW_NAME="${INPUT_PREVIEW_NAME:-$INPUT_VERSION}"
+          PREVIEW_NAME="$(printf '%s' "$RAW_NAME" | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9-]+/-/g; s/^-+//; s/-+$//')"
+
+          if [ -z "$PREVIEW_NAME" ]; then
+            echo "::error::Érvénytelen preview név."
+            exit 1
+          fi
+
+          if [ "$PREVIEW_NAME" = "dev" ]; then
+            echo "::error::A 'dev' preview-t a Cloudflare Workers Builds kezeli, innen biztonsági okból nem módosítható vagy törölhető."
+            exit 1
+          fi
+
+          echo "preview_name=$PREVIEW_NAME" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout target version (deploy)
+        if: inputs.action == 'deploy'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.version }}
+
+      - name: Checkout default branch (delete)
+        if: inputs.action == 'delete'
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static site
+        if: inputs.action == 'deploy'
+        run: npm run build
+
+      - name: Deploy Cloudflare Worker Preview
+        if: inputs.action == 'deploy'
+        env:
+          PREVIEW_NAME: ${{ steps.meta.outputs.preview_name }}
+        run: |
+          npx cf previews deploy ./build --preview-name "$PREVIEW_NAME" > preview-deploy.json
+          cat preview-deploy.json
+          PREVIEW_URL="$(node -e '
+            const fs = require("fs");
+            const data = JSON.parse(fs.readFileSync("preview-deploy.json", "utf8"));
+            const url = (data.preview_urls && data.preview_urls[0]) || "";
+            if (url) process.stdout.write(url);
+          ' || true)"
+          {
+            echo "## Demo Preview aktív"
+            echo ""
+            echo "- **Verzió:** \`${INPUT_VERSION}\`"
+            echo "- **Preview név:** \`${PREVIEW_NAME}\`"
+            if [ -n "$PREVIEW_URL" ]; then
+              echo "- **Élő demó link:** ${PREVIEW_URL}"
+            else
+              echo "- **Élő demó link:** https://${PREVIEW_NAME}-piese-salubrizare.ssiposs.workers.dev"
+            fi
+            echo ""
+            echo "_Demó után kapcsold le ugyanezzel a workflow-val (\`action: delete\`, \`version: ${INPUT_VERSION}\`)._"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Delete Cloudflare Worker Preview
+        if: inputs.action == 'delete'
+        env:
+          PREVIEW_NAME: ${{ steps.meta.outputs.preview_name }}
+        run: |
+          npx cf previews delete "$PREVIEW_NAME" --worker piese-salubrizare --force
+          {
+            echo "## Demo Preview lekapcsolva"
+            echo ""
+            echo "- **Törölt preview:** \`${PREVIEW_NAME}\`"
+            echo "- A Git tag (\`${INPUT_VERSION}\`) érintetlenül megmaradt."
+          } >> "$GITHUB_STEP_SUMMARY"
